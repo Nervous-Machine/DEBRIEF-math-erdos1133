@@ -4,7 +4,23 @@ A DEBRIEF mission record (protocol https://github.com/Nervous-Machine/DEBRIEF) f
 
 This claim is on the public claims board, https://math-board.nervousmachine.com, which shows its stage, who has contributed, and what it needs next.
 
-**Standing.** Certified 0. Accepted 0. Refuted 0. Open gaps 2. This record is at tier zero: the claim and its public artifacts are pinned, the checks still owed are listed, and nothing has been run or read yet. The first contribution is open.
+<!-- standing:begin -->
+**Standing, 27 Nov 2026.** Stage: Checks rerun. Needs next: No independent mathematician has reported reading the proof, and there is no referee report ([what would close it](ASKS.md)).
+
+| certified | accepted | refuted | open gaps | cycles filed | last cycle |
+|---|---|---|---|---|---|
+| 1 | 0 | 0 | 2 | 1 | 27 Nov 2026 |
+
+| | |
+|---|---|
+| checked by machine | Nervous Machine |
+| read by a person | nobody yet; no reading guide yet |
+| elsewhere | [DeepMind formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/6751c0f043985ac6647db28a45a63afdf21acffe/FormalConjectures/ErdosProblems/1133.lean): solved · [erdosproblems.com](https://www.erdosproblems.com/): open |
+| related | — |
+| tooling | GPT-6 Astra · tier: unknown (stated by the claimant as GPT-6 without a variant or tier; GPT-6 Astra reached Plus and higher plans from 3 to 4 September, the Pro variant on Pro, Business and Enterprise) |
+
+Rendered from `ledger/` at regeneration; the full record is `SCORECARD.md`, what is owed is `ASKS.md`. Standing words: 1 certified.
+<!-- standing:end -->
 
 ## The problem
 
